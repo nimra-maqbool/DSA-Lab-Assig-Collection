@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSCE21012.</title>
+    <style>
+       * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: whitesmoke;
+            justify-content: center;
+        }
+        h1 {
+            text-align: center;
+        }
+        p {
+            font-weight: 900;
+            margin-top: 5px;
+        }
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            max-width: 800px;
+        }
+        .box1 {
+            width: 350px;
+            background-color: darkseagreen;
+            margin: 12px 0;
+            padding: 24px;
+            height: 400px;
+            text-align: left;
+            border-radius: 5px;
+            align-items: center;
+            margin-right: 10px;
+        }
+        input {
+            width: 305px;
+            height: 25px;
+            border-style: none;
+            border-radius: 2px;
+            margin-top: 5px;
+            display: none; 
+        }
+        button {
+            margin-top: 17px;
+            margin-bottom: 16px;
+            cursor: pointer;
+            color: white;
+            height: 30px;
+            border-radius: 3px;
+            border-style: none;
+            width: 100px;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #3085C3;
+        }
+        .shape1 {
+            width: 305px;
+            height: 30px;
+            border-radius: 3px;
+            border-color: none;
+        }
+        img {
+            display: none; 
+            float: right; 
+            margin-left: 10px; 
+            margin-top: 10px; 
+            margin-bottom: 10px; 
+        }
+    </style>
+</head>
+<body>
+    <h2>Name: Nimra Maqbool.<br>Roll no. BSCE21012</h2>
+    <br>
+    <br>
+    <h1>Area Calculator</h1>
+    <div class="main-container">
+        <br>
+        <div class="container">
+            <div class="box1">
+                Select shape:
+                <form>
+                    <select class="shape1" id='SelectShape' onchange="toggleInputs()">
+                        <option>Please Choose</option>
+                        <option>Circle</option>
+                        <option>Triangle</option>
+                        <option>Rectangle</option>
+                        <option>Square</option>
+                        <option>Ellipse</option>
+                        <option>Trapezoid</option>
+                        <option>Parallelogram</option>
+                    </select><br/>
+                </form>
+                <img id="circleImage" src="circle.png" alt="Circle Image" width="50" height="50">
+                <img id="triangleImage" src="triangle.png" alt="Triangle Image" width="50" height="50">
+                <img id="rectangleImage" src="rectangle.png" alt="Rectangle Image" width="50" height="50">
+                <img id="squareImage" src="square.png" alt="Square Image" width="50" height="50">
+                <img id="ellipseImage" src="ellipse.png" alt="Ellipse Image" width="50" height="50">
+                <img id="trapazoidImage" src="trapazoid.png" alt="Trapezoid Image" width="50" height="50">
+                <img id="parallelogramImage" src="parallelogram.png" alt="Parallelogram Image" width="50" height="50">
+                <input type="number" id="radius">
+                <input type="number" id="length">
+                <input type="number" id="width">
+                <input type="number" id="base">
+                <input type="number" id="height">
+                <input type="number" id="lengthInput">
+                <input type="number" id="majorAxis">
+                <input type="number" id="minorAxis">
+                <input type="number" id="topBase">
+                <input type="number" id="bottomBase">
+                <input type="number" id="trapezoidHeight">
+                <input type="number" id="parallelogramBase">
+                <input type="number" id="parallelogramHeight">
+                <button onclick="calculateArea()">Calculate</button><br>
+                <p>Area:</p>
+                <input type="text" id="area" readonly><br>                
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript">
+        function toggleInputs() {
+            var selectedShape = document.getElementById('SelectShape').value;
+            var radiusInput = document.getElementById("radius");
+            var lengthInput = document.getElementById("length");
+            var widthInput = document.getElementById("width");
+            var baseInput = document.getElementById("base");
+            var heightInput = document.getElementById("height");
+            var majorAxisInput = document.getElementById("majorAxis");
+            var minorAxisInput = document.getElementById("minorAxis");
+            var topBaseInput = document.getElementById("topBase");
+            var bottomBaseInput = document.getElementById("bottomBase");
+            var trapezoidHeightInput = document.getElementById("trapezoidHeight");
+            var parallelogramBaseInput = document.getElementById("parallelogramBase");
+            var parallelogramHeightInput = document.getElementById("parallelogramHeight");
+    
+            var allInputs = document.querySelectorAll('input');
+            var allImages = document.querySelectorAll('img');
+            allInputs.forEach(function(input) {
+                input.style.display = "none";
+            });
+            allImages.forEach(function(image) {
+                image.style.display = "none";
+            });
+    
+            if (selectedShape === 'Circle') {
+                radiusInput.style.display = "block";
+                document.getElementById("circleImage").style.display = "block";
+            } else if (selectedShape === 'Rectangle') {
+                lengthInput.style.display = "block";
+                widthInput.style.display = "block";
+                document.getElementById("rectangleImage").style.display = "block";
+            } else if (selectedShape === 'Triangle') {
+                baseInput.style.display = "block";
+                heightInput.style.display = "block";
+                document.getElementById("triangleImage").style.display = "block";
+            } else if (selectedShape === 'Square') {
+                lengthInput.style.display = "block"; 
+                document.getElementById("squareImage").style.display = "block";
+            } else if (selectedShape === 'Ellipse') {
+                majorAxisInput.style.display = "block";
+                minorAxisInput.style.display = "block";
+                document.getElementById("ellipseImage").style.display = "block";
+            } else if (selectedShape === 'Trapezoid') {
+                topBaseInput.style.display = "block";
+                bottomBaseInput.style.display = "block";
+                trapezoidHeightInput.style.display = "block";
+                document.getElementById("trapazoidImage").style.display = "block";
+            } else if (selectedShape === 'Parallelogram') {
+                parallelogramBaseInput.style.display = "block";
+                parallelogramHeightInput.style.display = "block";
+                document.getElementById("parallelogramImage").style.display = "block";
+            }
+    
+            document.getElementById("area").style.display = "block";
+        }
+    
+        function calculateArea() {
+            var selectedShape = document.getElementById('SelectShape').value;
+            var length = document.getElementById("length").value;
+            var width = document.getElementById("width").value;
+            var radius = document.getElementById("radius").value;
+            var base = document.getElementById("base").value;
+            var height = document.getElementById("height").value;
+            var majorAxis = document.getElementById("majorAxis").value;
+            var minorAxis = document.getElementById("minorAxis").value;
+            var topBase = document.getElementById("topBase").value;
+            var bottomBase = document.getElementById("bottomBase").value;
+            var trapezoidHeight = document.getElementById("trapezoidHeight").value;
+            var parallelogramBase = document.getElementById("parallelogramBase").value;
+            var parallelogramHeight = document.getElementById("parallelogramHeight").value;
+            var area = 0;
+    
+            if (selectedShape === 'Circle') {
+                if (radius.trim() === '') {
+                    alert('Please enter a valid radius for the circle.');
+                    return;
+                }
+    
+                area = Math.PI * Math.pow(radius, 2);
+            } else if (selectedShape === 'Rectangle') {
+                if (length.trim() === '' || width.trim() === '') {
+                    alert('Please enter valid dimensions for the rectangle.');
+                    return;
+                }
+    
+                area = length * width;
+            } else if (selectedShape === 'Triangle') {
+                if (base.trim() === '' || height.trim() === '') {
+                    alert('Please enter valid base and height for the triangle.');
+                    return;
+                }
+    
+                area = (base * height) / 2;
+            } else if (selectedShape === 'Square') {
+                if (length.trim() === '') {
+                    alert('Please enter a valid side length for the square.');
+                    return;
+                }
+    
+                area = Math.pow(length, 2);
+            } else if (selectedShape === 'Ellipse') {
+                if (majorAxis.trim() === '' || minorAxis.trim() === '') {
+                    alert('Please enter valid major and minor axes for the ellipse.');
+                    return;
+                }
+    
+                area = Math.PI * majorAxis * minorAxis;
+            } else if (selectedShape === 'Trapezoid') {
+                if (topBase.trim() === '' || bottomBase.trim() === '' || trapezoidHeight.trim() === '') {
+                    alert('Please enter valid dimensions for the trapezoid.');
+                    return;
+                }
+    
+                area = ((parseInt(topBase) + parseInt(bottomBase)) / 2) * trapezoidHeight;
+            } else if (selectedShape === 'Parallelogram') {
+                if (parallelogramBase.trim() === '' || parallelogramHeight.trim() === '') {
+                    alert('Please enter valid base and height for the parallelogram.');
+                    return;
+                }
+                    area = parallelogramBase * parallelogramHeight;
+            }
+                document.getElementById("area").value = area;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html> 
+<html>
+    <head>
+        <title>BSCE21012.</title>
+    </head>
+    <style>
+        .div1 {
+        background-color: white;
+        width: 400px;
+        border: 2px solid black;
+        padding: 30px;
+        margin: 5px;
+      }
+      .div2 {
+        background-color: white;
+        width: 650px;
+        border: 2px solid black;
+        padding: 30px;
+        margin: 5px;
+      }
+      .button {
+        background-color: #0073E5;
+        border: none;
+        color: white;
+        padding: 12px 25px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 10px;
+        margin: 3px 2px;
+        cursor: pointer;
+      }
+      label{
+        width: 100px;
+        display: inline-block;
+        
+      }
+      
+        .checkboxes input{
+        margin: 0px 10px 15px 25px;
+        }
+        .radio input{
+         margin: 3px 29px 2px 26px;
+
+        }
+       
+        
+      
+    </style>
+    
+    <body>
+        <h2>Name: Nimra Maqbool.<br>Roll no. BSCE21012 </h2> 
+        <hr>
+            <font size = "6" color = "black" face = "Times New Roman"><b>Task 2:</font>  
+            <br>
+            <br>
+            <font size = "4" color = "black" face = "Times New Roman"><b>1: Form:</font>  
+                <br>
+                <br>    
+                <form name="myWebForm" action="mailto:youremail@email.com" method="post">
+                    <input type="checkbox" /> Checkbox 1<br />
+                    <input type="text" /> Enter Email:<br />
+                    <br>
+                    <input type="submit" value="SUBMIT" />
+                 </form>
+                <hr>
+                <br>
+            <font size = "4" color = "black" face = "Times New Roman"><b>2: Input:</font>
+                <br>
+                <form name="myWebForm" action="mailto:bsce21012@itu.edu.pk" method="post">
+                    <br>
+                    Check Box: <input name="" id="" type="checkbox" /><br />
+                    <br>
+                    Name: <input name="userName" id="userName" type="text" /><br />
+                    Yes: <input name="radioItem" id="radioItem" type="radio" />
+                    No: <input name="radioItem" id="radioItem" type="radio" /><br />
+                    <br>
+                    <input name="submitForm" id="submitForm" type="submit" value="SUBMIT" /> 
+                    <input name="resetForm" id="resetForm" type="reset" value="RESET" />
+                 </form>
+                 <hr>
+                 <font size = "4" color = "black" face = "Times New Roman"><b>3: Text Fields:</font>
+                <br>
+                <br>
+                 <form name="myWebForm" action="mailto:youremail@email.com" method="post">
+                    First Name: <input title="Please Enter Your First Name:" id="first" name="first" type="text" size="12" maxlength="3" value="Nimra" /><br />
+                    Last Name: <input title="Please Enter Your Last Name:" id="last" name="last" type="text" size="18" maxlength="3" value="Maqbool" /><br />
+                    <input type="submit" value="SUBMIT" />
+                    </form>
+                <hr>
+                <font size = "4" color = "black" face = "Times New Roman"><b>4: Password:</font>
+                <br>
+                <br>
+                <form name="myWebForm" action="mailto:youremail@email.com" method="post">
+                    First Name: <input title="Please Enter Your First Name" id="first" name="first" type="text" /> Last Name: <input title="Please Enter Your Last Name" id="last" name="last" type="text" />
+                    <br>
+                    Enter Password: <input type="password" title="Please Enter Your Password" size="15" maxlength="15" /><br />
+                    <br>
+                    <input type="submit" value="SUBMIT" />
+                    </form>
+                <hr>
+                <font size = "4" color = "black" face = "Times New Roman"><b>5: Reset:</font>
+                <br>
+                <form name="myWebForm" action="mailto:bsce21012@itu.edu.pk" method="post">
+                    <br>
+                    Name: <input name="userName" id="userName" type="text" /><br />
+                    <input name="resetForm" id="resetForm" type="reset" value="RESET" />
+                 </form>
+                 <font size = "4" color = "black" face = "Times New Roman"><b>6: Submit:</font>
+                    <form method="post" action="mailto:youremail@youremail.com" >
+                        <br>
+                        First: <input type="text" name="First" size="12" maxlength="12" />
+                        Last: <input type="text" name="Last" size="24" maxlength="24" /> 
+                        <br>
+                        <input type="submit" value="Send Email" /> 
+                        </form>
+                <font size = "4" color = "black" face = "Times New Roman"><b>6: Checkbox:</font>
+                    <br>
+                    <form name="myWebForm" action="mailto:youremail@email.com" method="post">
+                        <p>Please select the Completed tasks.</p>
+                        
+                        Task 1: <input type="checkbox" name="study" value="Task 1"  /><br />
+                        
+                        Task 2: <input type="checkbox" name="study" value="Task 2"  /><br /> 
+                        
+                        Task 3: <input type="checkbox" name="study" value="Task 3"  /><br /> 
+                        
+                        Task 4: <input type="checkbox" name="study" value="Task 4"  />
+                        <br>
+                        <input name="resetForm" id="resetForm" type="reset" value="RESET" />
+                        </form>
+                        <hr>
+                <font size = "4" color = "black" face = "Times New Roman"><b>7: Radio Buttons:</font>
+                    <br>
+                        <h4>Please choose a lab that you find intersting.</h4>
+                        <input type="radio" name="lab" /> : LCA<br />
+                        <input type="radio" name="lab" /> : DLD<br />
+                        <input type="radio" name="lab" /> : DBMS<br />
+                        <h4>Please select your gender.</h4>
+                        <input type="radio" name="gender" /> : Male<br />
+                        <input type="radio" name="gender" /> : Female<br />
+                        <br>
+                        <input name="resetForm" id="resetForm" type="reset" value="RESET" />
+                        <input type="submit" value="SUBMIT" />
+                    <hr>  
+                <font size = "4" color = "black" face = "Times New Roman"><b>8: Select:</font>
+                    <br>
+                    <br>
+                    <select size="4" name="selectionField" multiple="yes" > 
+                        <option value="NA" >None-- NA</option>
+                        <option value="CE" >Computer Engineering-- CE</option>
+                        <option value="CS" >Computer Science -- CS</option>
+                        <option value="MT" >Managment and Technology -- MT</option>
+                      </select>
+                    <br>
+                    <hr>
+                <font size = "4" color = "black" face = "Times New Roman"><b>8: Hidden Fields:</font>
+                    <br>
+                    <br>
+                    <form name="myWebForm" action="mailto:youremail@email.com" method="post">
+                        First Name: <input title="Please Enter Your First Name" id="first" name="first" type="text" size="12" maxlength="12" /> Last Name: <input title="Please Enter Your Last Name" id="last" name="last" type="text" size="18" maxlength="24" /><br />
+                        Enter Password: <input type="password" title="Please Enter Your Password" size="15" maxlength="15" /><br /><br />
+                        <input type="hidden" name="orderNumber" id="orderNumber" value="0024" />
+                        <input type="submit" value="SUBMIT" />
+                        <input type="reset" value="RESET" />
+                        </form>
+                        <hr>
+                <font size = "4" color = "black" face = "Times New Roman"><b>8: Upload:</font>
+                    <br>
+                    <br>
+                    <form name="myWebForm" action="mailto:youremail@email.com" method="post">
+                        <input type="hidden" name="MAX_FILE_SIZE" value="500" />
+                        <input type="file" name="uploadField" />
+                        </form>
+                        <hr>
+                <font size = "4" color = "black" face = "Times New Roman"><b>8: Text Areas:</font>
+                    <br>
+                    <br>
+                    <textarea name="myTextArea"cols="20" rows="10">Your responce should be limited to 100 characters.</textarea><br />
+                    <textarea name="myTextArea" cols="40" rows="2">Your responce should be limited to 200 characters.</textarea><br />
+                    <textarea  name="myTextArea" cols="45" rows="5">Your responce should be limited to 500 characters.</textarea><br />
+                    <br>
+                    <hr>
+                <font size = "4" color = "black" face = "Times New Roman"><b>9: Creating Forms:</font>
+                    <br>
+                    <br>
+                <div class="div1">
+                    <form name="myWebForm" action="mailto:youremail@email.com" method="post">
+                        First Name*
+                        <br>
+                        <input title="Please Enter Your First Name" id="first" name="first" type="text" placeholder = " First Name"  size="35" maxlength="35"/>
+                        <br>
+                        <br>
+                        Last Name*
+                        <br>
+                        <input title="Please Enter Your Last Name" id="last" name="last" type="text" placeholder = " Last Name"  size="35" maxlength="35" />
+                        <br>
+                        <br>
+                        Email*
+                        <br>
+                        <input type="email" title="Please Enter Your email" size="35" maxlength="35"/><br />
+                        <br>
+                        Massage
+                        <br>
+                        <textarea name="myTextArea" cols="22" rows="2"></textarea><br />
+                        <br>
+                        <input type="submit" class = "button" value="SUBMIT" /> 
+                        <input type="reset" class = "button" value="RESET" />
+                        </form>
+                </div>    
+                <br>
+                <br>
+             
+                        <div class="div2">
+                            <form name="myWebForm" action="mailto:youremail@email.com" method="post">                            <label>First Name</label>
+                            <input type="text" name="name" placeholder="First Name">
+                            <br><br>
+                            <label>Last Name</label>
+                            <input type="text" name="name" placeholder="Last name">
+                            <br><br>
+                            <label>Roll Number</label>
+                            <input type="text" name="Roll Number" placeholder="Roll Number">
+                            <br><br>
+                            <label>Department</label> 
+                            <input type="text" name="Department" placeholder="Enter Department">
+                            <br><br>
+                            <label>Phone No.</label>
+                            <input type="text" name="Phone Number" placeholder="Phone Number">
+                            <br><br>
+                            <label>Semester</label> 
+                            <input type="text" name="Current Semester" placeholder="Current Semester">
+                            <br><br>
+                            <div class = "checkboxes input">
+                                <label>City</label>
+                                <input type="checkbox" name="city" value="Lahore"/> Lahore
+                                <input type="checkbox" name="city" value="Multan"/> Multan
+                                <input type="checkbox" name="city" value="Daska"/> Daska 
+                            </div>
+                            <div class="radio input">
+                                <label>Year</label>
+                                <input type="radio" name="Year" />2024
+                                <input type="radio" name="YEar" />2025
+                            </div>
+                            <br>
+                                <label>Starting </label>
+                                <select name="selectionField"> 
+                                    <option value="CA" >2020 </option>
+                                    <option value="CO" >2021</option>
+                                    <option value="CN" >2022</option>
+                                    <option value="CN" >2023</option>
+
+                                  </select>
+                                  <label for="years">Year</label>
+                                  <select name="selectionField"> 
+                                    <option value="month" >January</option>
+                                    <option value="month" >February</option>
+                                    <option value="month" >March</option>
+                                    <option value="month" >April</option>
+                                    <option value="month" >May</option>
+                                    <option value="month" >June</option>
+                                    <option value="month" >July</option>
+                                    <option value="month" >August</option>
+                                    <option value="month" >September</option>
+                                    <option value="month" >October</option>
+                                    <option value="month" >November</option>
+                                    <option value="month" >December</option>
+                                  </select>
+                                  <label for="Months">Month</label>
+                                  <select name="selectionField"> 
+                                    <option value="date" >1</option>
+                                    <option value="date" >2</option>
+                                    <option value="date" >3</option>
+                                    <option value="date" >4</option>
+                                    <option value="date" >5</option>
+                                    <option value="date" >6</option>
+                                    <option value="date" >7</option>
+                                    <option value="date" >8</option>
+                                    <option value="date" >9</option>
+                                    <option value="date" >10</option>
+                                    <option value="date" >11</option>
+                                    <option value="date" >12</option>
+                                    <option value="date" >13</option>
+                                    <option value="date" >14</option>
+                                    <option value="date" >15</option>
+                                    <option value="date" >16</option>
+                                    <option value="date" >17</option>
+                                    <option value="date" >18</option>
+                                    <option value="date" >19</option>
+                                    <option value="date" >20</option>
+                                    <option value="date" >21</option>
+                                    <option value="date" >22</option>
+                                    <option value="date" >23</option>
+                                    <option value="date" >24</option>
+                                    <option value="date" >25</option>
+                                    <option value="date" >26</option>
+                                    <option value="date" >27</option>
+                                    <option value="date" >28</option>
+                                    <option value="date" >29</option>
+                                    <option value="date" >30</option>
+                                    <option value="date" >31</option>
+                                  </select>
+                                  <label for="Dates">Date</label>
+                                  <br>
+                                  <div style="text-align:center"> 
+                                    <br> 
+                                    <input name="resetForm" id="resetForm" type="reset" value="RESET" />
+                                    <input type="submit" value="SUBMIT" />
+                                </form>
+                                 </div> 
+                         
+                            </div>
+                
+    </body>
+</html>

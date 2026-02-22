@@ -1,0 +1,92 @@
+<html>
+    <head>
+        <title>BSCE21012.</title>
+    </head>
+    <style>
+         body{
+            background-color: #B4B4B3;
+            font-family: papyrus;
+        }
+    </style>
+    <body>
+        <h1>Name: Nimra Maqbool.<br>Roll no. BSCE21012 </h1> 
+        <hr>
+        <font size = "5" color = "black" face = "papyrus"><b>1. JS String Length: </font>
+            <br>
+            <br>
+            <script type="text/javascript">
+                var myString = "123456nimra";
+                var length = myString.length;
+                document.write("The string is this long: " + length);
+                document.write("<br />The length of the string is: " + myString.length);
+                </script>
+            <hr>
+            <font size = "5" color = "black" face = "papyrus"><b>2. JS String Split: </font>
+                <br>
+                <script type="text/javascript">
+                    var myString = "zero one two three four";
+                    
+                    var mySplitResult = myString.split(" ");
+                    
+                    for(i = 0; i < mySplitResult.length; i++){
+                        document.write("<br /> Element " + i + " = " + mySplitResult[i]); 
+                    }
+                    </script>
+            <hr>
+            <font size = "5" color = "black" face = "papyrus"><b>3. JS String Search : </font>
+                <br>
+                <br>
+                <script type="text/javascript">
+                    var myRegExp = /nimra/;
+                    var string1 = "Today zainab and nimra wasn't in the mood to do any work done.";
+                    var matchPos1 = string1.search(myRegExp);
+                    
+                    if(matchPos1 != -1)
+                        document.write("There was a match at position " + matchPos1 + "."); 
+                    else
+                        document.write("There was no match in the first string.");
+                    </script>
+                    <hr>
+            <font size = "5" color = "black" face = "papyrus"><b>4. JS String Replace : </font>
+                <br>
+                <br>
+                <script type="text/javascript">
+                    var visitorName = "Sir";
+                    var myOldString = "Hello username! I hope you enjoy your stay username.";
+                    var myNewString = myOldString.replace(/username/g, visitorName);
+                    
+                    document.write("Old string =  " + myOldString); 
+                    document.write("<br />New string = " + myNewString);
+                    </script>        
+                    <hr>
+            <font size = "5" color = "black" face = "papyrus"><b>5. JS indexOf : </font>
+                <br>
+                <br>
+                <script type="text/javascript">
+                    var aURL = "http://www.tizag.com/www.html";
+                    var aPosition = aURL.indexOf("www");
+                    var secondPos = aURL.indexOf("www", aPosition + 1);
+                    document.write("The position of www  =  " + aPosition); 
+                    document.write("<br />The position of the second www  =  " + secondPos); 
+                    </script>
+                    <hr>
+            <font size = "5" color = "black" face = "papyrus"><b>6. JS Compare : </font>
+                <br>
+                <br>
+                <script type="text/javascript">
+                    var username = "sir usman";
+                    if(username == "sir asim")
+                        document.write("Welcome special sir asim."); 
+                    else
+                        document.write("Access Denied!"); 
+                    document.write("<br /><br />Would you like to try again?<br /><br />");                    
+                    username = "sir asim";
+                    if(username == "sir asim")
+                        document.write("Welcome special sir asim."); 
+                    else
+                        document.write("Access Denied!"); 
+                    
+                    </script>
+                    <hr>
+    </body>
+</html>

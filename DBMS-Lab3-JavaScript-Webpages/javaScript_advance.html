@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <title>BSCE21012.</title>
+    </head>
+    <style>
+         body{
+            background-color: hsl(254, 56%, 84%);
+            font-family: papyrus;
+        }
+        .button1{
+            color: #65451F;
+            font: bold;
+            height: 30px;
+            width: 150px;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #C8E4B2;
+        }
+        .button2{
+            color: #65451F; 
+            font: bold;
+            height: 30px;
+            width: 150px;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #FFF6DC;
+        }
+    </style>
+    <body>
+        <h1>Name: Nimra Maqbool.<br>Roll no. BSCE21012 </h1> 
+        <font size = "5" color = "black" face = "papyrus"><b>1. JS Get element by ID: </font>
+         <br>
+         <br>
+         <script type="text/javascript">
+            function notEmpty(){
+                var myTextField = document.getElementById('myText');
+                if(myTextField.value != "")
+                    alert("You entered: " + myTextField.value +" " + "(⌐■_■)")
+                else
+                    alert("Please some text first! ಥ_ಥ")		
+            }
+            </script>
+            <input class ="button1" type='text' id='myText' />
+            <input class ="button2" type='button' onclick='notEmpty()' value='Form Checker' />
+            <hr>
+            <font size = "5" color = "black" face = "papyrus"><b>1. JS Get element by ID: </font>
+            <br>
+            <script type="text/javascript">
+                function changeText2(){
+                    var userInput = document.getElementById('userInput').value;
+                    document.getElementById('boldStuff2').innerHTML = userInput;
+                }
+                </script>
+                <p>Welcome to the site <b id='boldStuff2'>dude</b> </p> 
+                <input class ="button1" type='text' id='userInput'  />
+                <input class ="button2" type='button' onclick='changeText2()' value='Change Text'/>
+            <hr>
+    </body>
+</html>

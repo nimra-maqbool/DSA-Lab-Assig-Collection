@@ -1,0 +1,244 @@
+<html>
+    <head>
+        <title>BSCE21012.</title>
+    </head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .div0 {
+        background-color: white;
+        width: 300px;
+        border: 1px solid black;
+        padding: 5px;
+        margin: 0px;
+        height: 50px;
+      }
+      .div1 {
+        background-color: white;
+        width: 160;
+        border: 1px solid black;
+        padding: 5px;
+        margin: 0px;
+        height: 400px;
+      }
+      .div2 {
+        background-color: white;
+        width: 70px;
+        border: 1px solid black;
+        padding: 5px;
+        margin: 0px;
+        height: 200px;
+      }
+        .box {
+            display: inline-block;
+            width: 100px; /* Adjust the width for each box as needed */
+            height: 100px; /* Set the height as needed */
+            background-color: white; /* Change the background color as desired */
+            margin-right: 3px; /* Add spacing between the boxes */
+            border: 1px solid black;
+            text-align: center;
+        }
+        .box0 {
+        height: 100px; /* Set the height as needed */
+        background-color: white; /* Change the background color as desired */
+        text-align: center; /* Center text horizontally */
+        display: flex;
+        flex-direction: column;
+        justify-content: left;
+        position: relative; /* Required for pseudo-element */
+        border: 1px solid black;
+    }
+    .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        align-items: flex-start;
+    }
+    .container1 {
+    display: flex;
+    max-width: 650px; /* Set a max width for container1 */
+    margin: 0 auto; /* Center the container horizontally */
+    max-height: 250px;
+    align-items: flex-start; /* Align all items (frames) to the left */
+}
+
+        .div0 {
+        margin: 3px 0;
+    }
+
+        .box1 {
+        width: 75px;
+    }
+
+    .box2 {
+        width: 142px;
+    }
+
+    .box3 {
+        width: 75px;
+    }
+    .box4 {
+        width: 300px;
+        height: 250px;
+    }
+
+    .box5 {
+        width: 200px;
+        height: 250px;
+    }
+
+    .box6 {
+        width: 150px;
+        height: 250px;
+    }
+    .box-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100%; /* Ensure the content takes the full height of the box */
+    }
+    .box1-inner {
+        height: 100%; /* 100% of the box1's height */
+        background-color: white; /* Change the background color for the inner section */
+    }
+
+    /* Pseudo-element to create the vertical divider */
+    .box-divider {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 60%; /* Vertically center the divider */
+        height: 1px; /* Height of the horizontal divider line */
+        background-color: black; /* Color of the divider line */
+    }
+    </style>
+    <body>
+        <h2>Name: Nimra Maqbool.<br>Roll no. BSCE21012 </h2> 
+        <hr>
+            <font size = "6" color = "black" face = "Times New Roman"><b>Task 3:</font>  
+            <br>
+            <br>
+            <font size = "4" color = "black" face = "Times New Roman"><b>1: Body Tag:</font>  
+            <br>
+            <p>This is written inside the body.</p>
+            <hr>
+            <font size = "4" color = "black" face = "Times New Roman"><b>3: video Tag:</font>  
+            <br>
+            <object width="425" height="344"><param name="movie" value="http://www.youtube.com/v/opVb89Cmrtkamp;hl=enamp;fs=1">
+            </param><param name="allowFullScreen" value="true">
+            </param><param name="allowscriptaccess" value="always"></param>
+            <embed src="http://www.youtube.com/v/opVb89Cmrtk&hl=en&fs=1" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="425" height="344">
+            </embed>
+          </object>
+          <br>
+          <hr>
+          <font size = "4" color = "black" face = "Times New Roman"><b>4: style Tag:</font> 
+            <p id="contentParagraph" style="font-family: Georgia ; font-size: 12pt; color: #0900C4;">
+                I have changed the font and color of text and used style tag.
+                </p>
+            <br>
+            <hr>
+        <font size = "4" color = "black" face = "Times New Roman"><b>5: Div:</font>
+            <br>
+            <div id="myDiv" name="myDiv" title="Example Div Element" style="color: #0900C4; font: Helvetica 12pt;border: 1px solid black;">
+                <h5>Task 3 Div:</h5>
+                <p>We are using Div tag.</p>
+                <p>The color is blue.</p>
+              </div> 
+            <br>
+            <hr>
+        <font size = "4" color = "black" face = "Times New Roman"><b>5: Layouts:</font>
+            <br>
+            <table cellspacing="1" cellpadding="0" border="0"
+            bgcolor="black" id="shell" height="250" width="400">
+            <tr height="50">
+                <td colspan="2" bgcolor="white">
+                    <table title="Banner" id="banner" border="0">
+                        <tr><td>Heading here</td></tr>
+                    </table>
+                </td>
+            </tr>
+            <tr height="200">
+                <td bgcolor="white">
+                    <table id="navigation" title="Navigation" border="0">
+                        <tr><td>Bullet!</td></tr>
+                        <tr><td>Points!</td></tr>
+                        <tr><td>here!</td></tr>
+                    </table>
+                </td><td bgcolor="white">
+                    <table title="Content" id="content" border="0">
+                        <tr><td>Rest of the content here.</td></tr>
+                    </table>
+                </td>
+            </tr>
+            </table>
+            <br>
+            <table id="shell" bgcolor="blue" border="1" height="200" width="300">
+                <tr>
+                   <td>
+                      <table id="inner" bgcolor="white" height="100" width="100">
+                         <tr>
+                            <td>Dabay k Andar Daba!</td>
+                         </tr>
+                      </table>
+                   </td>
+                </tr>
+             </table>
+             <hr>
+            <font size = "4" color = "black" face = "Times New Roman"><b>6: Entities:</font>
+             <p>
+                Less than - &lt; <br />
+                Greater than - &gt; <br />
+                Body tag - &lt;body&gt;
+                </p>
+                <hr>
+            <font size = "4" color = "black" face = "Times New Roman"><b>7: Scripts:</font>  
+                <script type="text/javascript">
+                    <!--script
+                    ***Some JavaScript code should go here***
+                    -->
+                    </script>
+                    <hr> 
+            <font size = "4" color = "black" face = "Times New Roman"><b>8: Div Layout and frame:</font>  
+                <br>
+                <br>
+            <div class = "container">
+            <div class = "div0">
+                <div class ="box-content">
+                <p><font size = "4" color = "green" face = "Times New Roman"><b>Header</font></p>
+                </div>
+            </div>
+            <div class = "div0">
+                <div class="box-content">
+                <p><font size = "4" color = "green" face = "Times New Roman"><b> Navigation menu</font></p>
+                </div>
+            </div>
+            <div class="box box1"> <div class="box-content"><p><font size = "4" color = "green" face = "Times New Roman"><b>Content</font></p></div></div>
+            <div class="box box2"> <div class="box-content"><p><font size = "4" color = "green" face = "Times New Roman"><b>Main Content</font></p></div></div>
+            <div class="box box3"> <div class="box-content"><p><font size = "4" color = "green" face = "Times New Roman"><b>Content</font></p></div></div>
+            <div class = "div0">
+                <div class ="box-content">
+                    <p><font size = "4" color = "green" face = "Times New Roman"><b>Footer</font></p>
+                    </div>
+                </div>
+            </div>
+                <br>   
+                <hr>
+                <br>
+                <p><font size = "5" color = "Black" face = "Times New Roman"><b>Figure 2:</b></font></p>
+                <div class="container1">
+                    <div class="box0 box4">
+                        <div class="box-divider"><h1>Frame 2</h1>Content of frame 2</div>
+                        <div class="box1-inner"><h1>Frame 1</h1>Content of frame 1</div>
+                        <div class="box-content"><b></b></div>
+                    </div>
+                    <div class="box0 box5">
+                        <div class="box-content"><h1>Frame 3</h1>Content of frame 3</div>
+                    </div>
+                    <div class="box0 box6">
+                        <div class="box-content"><h1>Frame 4</h1>Content of frame 4</div>
+                    </div>
+                </div>
+    </body>
+</html>
